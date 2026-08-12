@@ -1,0 +1,12 @@
+[project]
+name = "lb-nginx-rate-limit-redis-lua-mong-db-redis-stream"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.141.1",
+    "pymongo>=4.17.0",
+    "redis>=8.1.0",
+    "uvicorn[standard]>=0.52.1",
+]
